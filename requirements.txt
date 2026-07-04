@@ -1,0 +1,22 @@
+# Core data processing
+pandas
+numpy
+scipy
+
+# Machine Learning - SVM approach
+scikit-learn
+joblib
+
+# Explainability (SVM notebook)
+lime
+shap
+
+# Visualization
+matplotlib
+seaborn
+
+# Deep Learning - IndoBERT approach
+torch
+transformers
+datasets
+accelerate
